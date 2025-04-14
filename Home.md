@@ -58,14 +58,8 @@ We’ve categorized common cybercrimes to help victims and contributors understa
 ## Community-Backed Learning Resources
 ### Courses
 
-* [The Complete Cyber Security Course – Nathan House (Udemy)](https://www.udemy.com/course/the-complete-cyber-security-course/)
-What it covers:
-    * Network security
-    * Anonymity and privacy (Tor, VPNs, etc.)
-    * Endpoint protection
-Why it’s useful: It's structured for total beginners through to advanced users, taught by a respected cybersecurity expert.
-
 * [Introduction to Cyber Security – Open University / FutureLearn](https://www.futurelearn.com/courses/introduction-to-cyber-security)
+
 What it covers:
     * Threat landscape overview
     * Authentication, malware, cryptography basics
