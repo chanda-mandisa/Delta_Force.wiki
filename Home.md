@@ -59,21 +59,20 @@ We’ve categorized common cybercrimes to help victims and contributors understa
 ### Courses
 
 * [Introduction to Cyber Security – Open University / FutureLearn](https://www.futurelearn.com/courses/introduction-to-cyber-security)
-
-What it covers:
-    * Threat landscape overview
-    * Authentication, malware, cryptography basics
-    * Cyber hygiene and risk assessment
-Why it’s useful: Developed with UK government support; very accessible for non-technical learners.
+    * What it covers:
+       * Threat landscape overview
+       * Authentication, malware, cryptography basics
+       * Cyber hygiene and risk assessment
+    * Why it’s useful: Developed with UK government support; very accessible for non-technical learners.
 
 ### YouTube Channels
-
+    * 
 
 ### Platforms
-
+    * 
 
 ## Templates
-
+    * 
 
 ## Contributing
 
